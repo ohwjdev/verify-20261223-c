@@ -103,6 +103,14 @@
                <p>Set the score definition (P0005)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-23">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the repeats and endings (P0004)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -978,7 +986,7 @@
                      <tie xml:id="d1v01tla" startid="#z9p89qt" endid="#pjdayrv" curvedir="below" />
                      <tie xml:id="xtk06m4" startid="#vaqz4zt" endid="#mum6hti" curvedir="above" />
                   </measure>
-                  <measure xml:id="measure-25" n="4" facs="#zone-2-4">
+                  <measure xml:id="measure-25" n="4" right="rptend" facs="#zone-2-4">
                      <staff xml:id="staff-4" n="1">
                         <layer xml:id="layer-4" n="1"/>
                      </staff>
@@ -1550,6 +1558,7 @@
                      <slur xml:id="jc45pi2" startid="#gyv2y3j" endid="#vrqf3uq" curvedir="below" />
                      <beamSpan xml:id="s1kvpsjm" startid="#qwpxuts" endid="#ylc27is" />
                      <slur xml:id="t3ko5hs" startid="#qwpxuts" endid="#c1bod4gg" curvedir="below" />
+                     <repeatMark xml:id="repeatMark-33-1" func="fine" staff="1" tstamp="3" place="above">Fine</repeatMark>
                   </measure>
                </section>
             </score>
