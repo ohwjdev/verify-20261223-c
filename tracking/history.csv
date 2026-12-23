@@ -23,3 +23,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T14:29:00.381Z,P0004,,297915765,submit_encoding,accepted,,campaign.submitRepeats,1,"{""task_id"":""P0004"",""repeats"":2,""endings"":0,""signs"":1}",22
 2026-12-23T14:29:38.224Z,P0004,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0004"",""subtask_id"":""S0001""}",23
 2026-12-23T14:30:02.900Z,P0004,S0001,297915765,submit_validation,accepted,pass,campaign.submitValidation,2,"{""task_id"":""P0004"",""subtask_id"":""S0001"",""verdict"":""pass""}",24
+2026-12-23T14:30:33.875Z,P0005,,297915765,claim_encoding,accepted,,campaign.claimTask,1,"{""task_id"":""P0005""}",25
